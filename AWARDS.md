@@ -4,7 +4,7 @@ This file is an internal archive of Xuanwen Zhu's competition awards. It is not 
 
 The homepage uses the familiar ACM-ICPC label for ICPC-series awards. These display labels do not alter the official titles on certificates.
 
-The homepage uses “Gold Award” for both gold medals and first prizes. The table below retains the original award labels and lists placements separately.
+The homepage uses “Gold Award” only for ICPC and CCPC results. GPLT and CACC retain their national and provincial “First Prize” labels. The table below preserves the original award records.
 
 ## Competition Awards
 
