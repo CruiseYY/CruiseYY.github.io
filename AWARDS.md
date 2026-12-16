@@ -13,7 +13,7 @@ The homepage uses the familiar ACM-ICPC label for ICPC-series awards. These disp
 | ACM-ICPC Invitational Contests | Gold Medal (3rd Place) | Previous archive records 2 Gold across ICPC Invitational Contests; 3rd Place refers to the Wuhan contest | — | User clarification on 2026-11-17: merge the Wuhan and ICPC invitational entries and omit the location from the display name; exact edition and official title to confirm |
 | China Collegiate Programming Contest (CCPC) Regional Contests | Gold Medal | — | — | User update on 2026-11-17; exact regional site and competition year to confirm |
 | China Collegiate Programming Contest (CCPC) Finals | Silver Medal | — | — | Current profile records; CCPC certificate image available locally |
-| ACM-ICPC Hubei Provincial Programming Contest | Champion (First Prize) | — | — | Placement confirmed by the participant on 2026-12-16 |
+| ACM-ICPC Hubei Provincial Programming Contest | First Prize (Champion) | — | — | Placement confirmed by the participant on 2026-12-16 |
 | Huawei Software Challenge · Hubei–Hunan | Regional Second Prize; Regional Third Prize | — | — | Current profile records |
 | Group Programming Ladder Tournament (GPLT) | National First Prize | — | — | Current profile records |
 | AI Algorithm Peak Competition | National Second Prize | — | — | Current profile records |
