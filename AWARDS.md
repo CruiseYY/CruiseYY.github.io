@@ -9,16 +9,16 @@ The homepage uses the familiar ACM-ICPC label for ICPC-series awards. These disp
 | Competition | Award | Count / Additional Result | Year | Evidence or Source |
 |---|---|---:|---:|---|
 | ACM-ICPC Asia Regional Contests | Gold Medal; Silver Medal | 2 Gold, 2 Silver | — | Current profile records; certificate files available locally |
-| ACM-ICPC Asia Regional Finals | Bronze Medal | — | — | Current profile records |
+| ACM-ICPC Asia East Continent Final (EC-Final) | Bronze Medal | — | — | Personal record. [Official English name](https://icpc.pku.edu.cn/tzgg/109d767bb4464b24a5aa18563b65238e.htm) and [Chinese title](https://icpc.pku.edu.cn/tzgg/29c98d873cee441ea8709973cc564217.htm) |
 | ACM-ICPC Invitational Contests | Gold Medal (3rd Place) | Previous archive records 2 Gold across ICPC Invitational Contests; 3rd Place refers to the Wuhan contest | — | User clarification on 2026-11-17: merge the Wuhan and ICPC invitational entries and omit the location from the display name; exact edition and official title to confirm |
 | China Collegiate Programming Contest (CCPC) Regional Contests | Gold Medal | — | — | User update on 2026-11-17; exact regional site and competition year to confirm |
 | China Collegiate Programming Contest (CCPC) Finals | Silver Medal | — | — | Current profile records; CCPC certificate image available locally |
-| Hubei Provincial Programming Contest | First Prize | — | — | Current profile records; placement certificate available locally |
+| ACM-ICPC Hubei Provincial Programming Contest | Champion (First Prize) | — | — | Placement confirmed by the participant on 2026-12-16 |
 | Huawei Software Challenge · Hubei–Hunan | Regional Second Prize; Regional Third Prize | — | — | Current profile records |
 | Group Programming Ladder Tournament (GPLT) | National First Prize | — | — | Current profile records |
 | AI Algorithm Peak Competition | National Second Prize | — | — | Current profile records |
 | Statistical Modeling Competition | Provincial Second Prize | — | — | Current profile records |
-| CCF Algorithm Capability Competition (CACC) | Provincial Second Prize | — | — | [CACC official website](https://cacc.ccf.org.cn/#/home) |
+| CCF Algorithm Capability Competition (CACC) | Provincial First Prize | — | — | Personal update on 2026-12-16. [CACC official website](https://cacc.ccf.org.cn/#/home) |
 
 ## Local Evidence Files
 
