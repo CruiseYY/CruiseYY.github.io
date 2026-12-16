@@ -4,6 +4,8 @@ This file is an internal archive of Xuanwen Zhu's competition awards. It is not 
 
 The homepage uses the familiar ACM-ICPC label for ICPC-series awards. These display labels do not alter the official titles on certificates.
 
+The homepage uses “Gold Award” for both gold medals and first prizes. The table below retains the original award labels and lists placements separately.
+
 ## Competition Awards
 
 | Competition | Award | Count / Additional Result | Year | Evidence or Source |
